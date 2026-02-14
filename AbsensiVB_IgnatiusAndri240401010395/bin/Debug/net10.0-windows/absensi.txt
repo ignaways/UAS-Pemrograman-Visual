@@ -1,0 +1,4 @@
+123113,ignatius ,Hadir
+123123,Andri ,Hadir
+2321124,putra,Alpha
+2026-02-04,1,budi,Izin

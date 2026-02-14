@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Igna\\Perkuliahan\\semester 2\\Pemrograman Visual\\sesi16 - UAS\\AbsensiVB\\AbsensiVB_IgnatiusAndri240401010395\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC933B76-7F29-FC5E-0B8C-3904A2EE0EC3}|AbsensiVB_IgnatiusAndri240401010395\\AbsensiVB_IgnatiusAndri240401010395.vbproj|c:\\igna\\perkuliahan\\semester 2\\pemrograman visual\\sesi16 - uas\\absensivb\\absensivb_ignatiusandri240401010395\\absensivb_ignatiusandri240401010395\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{FC933B76-7F29-FC5E-0B8C-3904A2EE0EC3}|AbsensiVB_IgnatiusAndri240401010395\\AbsensiVB_IgnatiusAndri240401010395.vbproj|solutionrelative:absensivb_ignatiusandri240401010395\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC933B76-7F29-FC5E-0B8C-3904A2EE0EC3}|AbsensiVB_IgnatiusAndri240401010395\\AbsensiVB_IgnatiusAndri240401010395.vbproj|c:\\igna\\perkuliahan\\semester 2\\pemrograman visual\\sesi16 - uas\\absensivb\\absensivb_ignatiusandri240401010395\\absensivb_ignatiusandri240401010395\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FC933B76-7F29-FC5E-0B8C-3904A2EE0EC3}|AbsensiVB_IgnatiusAndri240401010395\\AbsensiVB_IgnatiusAndri240401010395.vbproj|solutionrelative:absensivb_ignatiusandri240401010395\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Igna\\Perkuliahan\\semester 2\\Pemrograman Visual\\sesi16 - UAS\\AbsensiVB\\AbsensiVB_IgnatiusAndri240401010395\\AbsensiVB_IgnatiusAndri240401010395\\Form1.vb",
+              "RelativeDocumentMoniker": "AbsensiVB_IgnatiusAndri240401010395\\Form1.vb",
+              "ToolTip": "C:\\Igna\\Perkuliahan\\semester 2\\Pemrograman Visual\\sesi16 - UAS\\AbsensiVB\\AbsensiVB_IgnatiusAndri240401010395\\AbsensiVB_IgnatiusAndri240401010395\\Form1.vb",
+              "RelativeToolTip": "AbsensiVB_IgnatiusAndri240401010395\\Form1.vb",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowEMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-03T12:06:41.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Igna\\Perkuliahan\\semester 2\\Pemrograman Visual\\sesi16 - UAS\\AbsensiVB\\AbsensiVB_IgnatiusAndri240401010395\\AbsensiVB_IgnatiusAndri240401010395\\Form1.vb",
+              "RelativeDocumentMoniker": "AbsensiVB_IgnatiusAndri240401010395\\Form1.vb",
+              "ToolTip": "C:\\Igna\\Perkuliahan\\semester 2\\Pemrograman Visual\\sesi16 - UAS\\AbsensiVB\\AbsensiVB_IgnatiusAndri240401010395\\AbsensiVB_IgnatiusAndri240401010395\\Form1.vb [Design]",
+              "RelativeToolTip": "AbsensiVB_IgnatiusAndri240401010395\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-03T11:56:44.994Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
